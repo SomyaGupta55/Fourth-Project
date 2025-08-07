@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Listing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Product Store</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="project.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="product-page-container">
+        <aside class="sidebar">
+            <h2>Filters</h2>
+            <div class="filter-group">
+                <h3>Category</h3>
+                <label><input type="checkbox" class="category-filter" value="Electronics"> Electronics</label>
+                <label><input type="checkbox" class="category-filter" value="Clothing"> Clothing</label>
+            </div>
+            <div class="filter-group">
+                <h3>Sort By</h3>
+                <select id="sort-select">
+                    <option value="default">Default</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="rating-desc">Rating: High to Low</option>
+                </select>
+            </div>
+        </aside>
+        <section class="products-section">
+            <div id="product-grid">
+                </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; Made by Somya Gupta.All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
